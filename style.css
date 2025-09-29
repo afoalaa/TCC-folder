@@ -1,0 +1,200 @@
+/*body {
+  background-image: url("backgrdimg.jpg");
+  background-size: cover;       
+  background-repeat: no-repeat;
+  background-position: center;  
+  height: 100vh;                
+  margin: 0;                    
+}*/
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh; /* full height */
+  background-image: url("backgrdimg.jpg");
+  background-size: cover;       /* make it fill the screen */
+  background-repeat: no-repeat; /* prevent tiling */
+  background-position: center;  /* keep it centered */
+  background-attachment: fixed; /* makes it stay while scrolling */
+}
+
+
+.header {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; /* space between items */
+  align-items: center;
+  
+  background: white; /* solid white bar */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* subtle shadow */
+
+}
+
+/* Logo */
+.logo img {
+  width: 200px;
+  padding-left: 50px;
+
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+  .header-right p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  }
+
+
+/* Button */
+.admin-btn {
+  
+  padding: 16px;
+  width: 150px;
+  border: none;
+  border-radius: 10px;
+  background: orangered;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+header button:hover {
+  background: #004080;
+}
+
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  color: white;                 /* text stands out on bg */
+  padding: 120px 20px;          /* space from top */
+  max-width: 800px;
+  margin: 0 auto;               /* center horizontally */
+}
+
+/* Main Heading */
+.hero h1 {
+  font-size: 48px;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* Subheading */
+.hero h2 {
+  font-size: 32px;
+  margin: 10px 0 20px;
+  font-weight: 600;
+}
+
+/* Highlighted span */
+.hero h2 span {
+  color: orangered;   /* golden highlight */
+}
+
+/* Paragraph */
+.hero p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Buttons container */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Primary button */
+.primary-btn {
+  background: orangered;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  width: 300px;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+
+}
+
+.primary-btn:hover {
+  background: #004080;
+}
+
+/* Secondary button */
+.secondary-btn {
+  background: rgb(2, 48, 2);
+  color: white;
+  padding: 12px 24px;
+  border: 2px solid none;
+  width: 150px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+}
+
+.secondary-btn:hover {
+  background: white;
+  color: #0066cc;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 20px; /* spacing between cards */
+  max-width: 1000px;
+  margin: 40px auto; /* center the whole section */
+  padding: 0 20px;
+  margin-top: -70px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 30px;
+  text-align: center;
+  border-radius: 8px;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.footer {
+  display: flex;                   
+  justify-content: space-between;  
+  align-items: flex-start;         
+  background-color: rgba(3, 3, 44, 0.7);            
+  color: white;                    
+  padding: 5px o;              
+  font-size: 14px;
+  height: -5px;
+}
+
+.center{
+ display: flex;
+ justify-content: center;
+ background-color: rgba(255, 255, 255, 0.8);
+ height: 50px;
+ justify-content: space-between;
+ font-family: arial;
+ font-weight: bold;
+ padding-left: 50px;
+ padding-right: 50px;
+ padding-top: 20px;
+}
